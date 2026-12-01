@@ -5,23 +5,23 @@ class Lazylongarm < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.8.0/lazylongarm_0.8.0_darwin_arm64.tar.gz"
-      sha256 "4fa9b5f1a0cb6ad233329d3255bdb97d54eeacc3794b234dd540400c3b063db1"
+      url "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.8.1/lazylongarm_0.8.1_darwin_arm64.tar.gz"
+      sha256 "aa593de356c68fd5b9acdfc4eb4988d461d39cc917d2636a639dba8a9108c89d"
     end
     on_intel do
-      url "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.8.0/lazylongarm_0.8.0_darwin_amd64.tar.gz"
-      sha256 "bab6f867bb59bb15f10bd635c32c6f80ad9f45caaedee953f24b1a792b0c6a4f"
+      url "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.8.1/lazylongarm_0.8.1_darwin_amd64.tar.gz"
+      sha256 "5084bdebd59bd3ed1b5ab7d084b8631b62750d652ef44eb03f399830d54f88ab"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.8.0/lazylongarm_0.8.0_linux_arm64.tar.gz"
-      sha256 "f0f1683b476b6a37e29bfd888312909b7ff40e8f75f37502a174792628478671"
+      url "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.8.1/lazylongarm_0.8.1_linux_arm64.tar.gz"
+      sha256 "0033431b4a3586f23af97e9d606eea2348d1d46b896cefa33177987340a88853"
     end
     on_intel do
-      url "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.8.0/lazylongarm_0.8.0_linux_amd64.tar.gz"
-      sha256 "2b9de3509ed4f5b530406ff62a86ef6b5480160465e7a4905a5b30c10c8dbde7"
+      url "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.8.1/lazylongarm_0.8.1_linux_amd64.tar.gz"
+      sha256 "1fb3632a18d0b1648f33495b28b4c5058df5fe54becb1990b81ef39790ed4f48"
     end
   end
 
