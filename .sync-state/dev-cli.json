@@ -1,37 +1,37 @@
 {
   "assets": {
     "darwin_amd64": {
-      "asset_id": 816338694,
-      "name": "dev-cli_v0.3.9_darwin_amd64.tar.gz",
-      "sha256": "2ca412ed83e61b7fd7cab9d13cad3ee90915d71540c897176bd0b5802ee906d1",
-      "size": 13205654,
-      "url": "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.9/dev-cli_v0.3.9_darwin_amd64.tar.gz"
+      "asset_id": 831727941,
+      "name": "dev-cli_v0.3.10_darwin_amd64.tar.gz",
+      "sha256": "9f32c3c62f65bcd6880804baebeb80c230cc34c0acb3f60e8dc83c990d71ad94",
+      "size": 13210275,
+      "url": "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.10/dev-cli_v0.3.10_darwin_amd64.tar.gz"
     },
     "darwin_arm64": {
-      "asset_id": 816338799,
-      "name": "dev-cli_v0.3.9_darwin_arm64.tar.gz",
-      "sha256": "a0b1e714d40b13611900e5b4eb57acadcf31c60d5974d655bfabafc9e793c0cf",
-      "size": 12503162,
-      "url": "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.9/dev-cli_v0.3.9_darwin_arm64.tar.gz"
+      "asset_id": 831728154,
+      "name": "dev-cli_v0.3.10_darwin_arm64.tar.gz",
+      "sha256": "fb746ca6129b70d17f7ef0002088f7fa8031668844449a98c5bd89e4ecf35b00",
+      "size": 12511503,
+      "url": "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.10/dev-cli_v0.3.10_darwin_arm64.tar.gz"
     },
     "linux_amd64": {
-      "asset_id": 816338879,
-      "name": "dev-cli_v0.3.9_linux_amd64.tar.gz",
-      "sha256": "e535b6ad67881d8fc06096b9e330c4641a2601997beff177ff650e4228873b0f",
-      "size": 13158802,
-      "url": "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.9/dev-cli_v0.3.9_linux_amd64.tar.gz"
+      "asset_id": 831728295,
+      "name": "dev-cli_v0.3.10_linux_amd64.tar.gz",
+      "sha256": "16fbc343c0d44a9e39109ed4cb5964fc42ebeb2a9f8a3ebc53410252a24e57e0",
+      "size": 13165135,
+      "url": "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.10/dev-cli_v0.3.10_linux_amd64.tar.gz"
     },
     "linux_arm64": {
-      "asset_id": 816338969,
-      "name": "dev-cli_v0.3.9_linux_arm64.tar.gz",
-      "sha256": "260b8458670980303a382a762eb0dc75791a3a3dcbd3f34ead3990d004ceb517",
-      "size": 12115305,
-      "url": "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.9/dev-cli_v0.3.9_linux_arm64.tar.gz"
+      "asset_id": 831728431,
+      "name": "dev-cli_v0.3.10_linux_arm64.tar.gz",
+      "sha256": "a7290d4367388e57b0aabf1e639298acaefbd385241179cdf9f9d7cb1c2eb150",
+      "size": 12123347,
+      "url": "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.10/dev-cli_v0.3.10_linux_arm64.tar.gz"
     }
   },
-  "checksum_asset_id": 816338578,
-  "checksum_sha256": "b0357c23e0984b20b636bc30f3daa802e54b66d73685e29d590f6a7127be2c42",
-  "release_id": 464431343,
-  "tag": "v0.3.9",
-  "version": "0.3.9"
+  "checksum_asset_id": 831727788,
+  "checksum_sha256": "c6cb452d95c28a816d5eea82a4b7a7c96485818e09749db5ba12e55bea6bd910",
+  "release_id": 469031002,
+  "tag": "v0.3.10",
+  "version": "0.3.10"
 }
