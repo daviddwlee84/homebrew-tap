@@ -10,23 +10,23 @@ class DevCli < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.10/dev-cli_v0.3.10_darwin_arm64.tar.gz"
-      sha256 "fb746ca6129b70d17f7ef0002088f7fa8031668844449a98c5bd89e4ecf35b00"
+      url "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.11/dev-cli_v0.3.11_darwin_arm64.tar.gz"
+      sha256 "a450ea3418755930c3eeed6dd0b77bb2ab93cb0c326cea6189a979bdc4717ce6"
     end
     on_intel do
-      url "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.10/dev-cli_v0.3.10_darwin_amd64.tar.gz"
-      sha256 "9f32c3c62f65bcd6880804baebeb80c230cc34c0acb3f60e8dc83c990d71ad94"
+      url "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.11/dev-cli_v0.3.11_darwin_amd64.tar.gz"
+      sha256 "52422a12109e0f68466807f04a8f7f03b17f1fe562dc728adf0686835203a31f"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.10/dev-cli_v0.3.10_linux_arm64.tar.gz"
-      sha256 "a7290d4367388e57b0aabf1e639298acaefbd385241179cdf9f9d7cb1c2eb150"
+      url "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.11/dev-cli_v0.3.11_linux_arm64.tar.gz"
+      sha256 "590914b24d6a8fa8edf16c2abed0f1a7d91f62d6c14dcf98742bb0589b1856b2"
     end
     on_intel do
-      url "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.10/dev-cli_v0.3.10_linux_amd64.tar.gz"
-      sha256 "16fbc343c0d44a9e39109ed4cb5964fc42ebeb2a9f8a3ebc53410252a24e57e0"
+      url "https://github.com/daviddwlee84/dev-cli/releases/download/v0.3.11/dev-cli_v0.3.11_linux_amd64.tar.gz"
+      sha256 "6452f41e56b3a1390a40dd2bf2ba0935bdb9efe49c51fe41035b31b85a78da38"
     end
   end
 
