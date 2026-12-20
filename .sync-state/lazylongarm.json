@@ -1,37 +1,37 @@
 {
   "assets": {
     "darwin_amd64": {
-      "asset_id": 910154470,
-      "name": "lazylongarm_0.12.0_darwin_amd64.tar.gz",
-      "sha256": "5129794f421d9d9b4dc975cf11d28f47eadc8bb11f1f27d292ea8d77e2c93a47",
-      "size": 5892365,
-      "url": "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.12.0/lazylongarm_0.12.0_darwin_amd64.tar.gz"
+      "asset_id": 911719113,
+      "name": "lazylongarm_0.13.0_darwin_amd64.tar.gz",
+      "sha256": "e401c0b18ecb93c025ccffb3d02ba8ea60c87e3d769603016b2449564a436c0e",
+      "size": 5916145,
+      "url": "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.13.0/lazylongarm_0.13.0_darwin_amd64.tar.gz"
     },
     "darwin_arm64": {
-      "asset_id": 910154468,
-      "name": "lazylongarm_0.12.0_darwin_arm64.tar.gz",
-      "sha256": "f0adbacc17c2a6aa14fad4068c526d315682e08126a3ef2e9faba4fd3243cbf0",
-      "size": 5495812,
-      "url": "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.12.0/lazylongarm_0.12.0_darwin_arm64.tar.gz"
+      "asset_id": 911719114,
+      "name": "lazylongarm_0.13.0_darwin_arm64.tar.gz",
+      "sha256": "a8932071da36ed4779166830c92e1bf4c54dedf5d455a709d5651bbd27be394d",
+      "size": 5518940,
+      "url": "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.13.0/lazylongarm_0.13.0_darwin_arm64.tar.gz"
     },
     "linux_amd64": {
-      "asset_id": 910154469,
-      "name": "lazylongarm_0.12.0_linux_amd64.tar.gz",
-      "sha256": "c7979f4198217b5f0882da5b792b2e36fbb28e540bd5ce8a51b0253add1cd9fd",
-      "size": 5481006,
-      "url": "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.12.0/lazylongarm_0.12.0_linux_amd64.tar.gz"
+      "asset_id": 911719116,
+      "name": "lazylongarm_0.13.0_linux_amd64.tar.gz",
+      "sha256": "7afe37be31b38c0fdf67e0e7fd5dd51eb58bf9039a6d74ce844dcd7260e3acd2",
+      "size": 5504798,
+      "url": "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.13.0/lazylongarm_0.13.0_linux_amd64.tar.gz"
     },
     "linux_arm64": {
-      "asset_id": 910154471,
-      "name": "lazylongarm_0.12.0_linux_arm64.tar.gz",
-      "sha256": "8d12ba805d3267dfb8e0207e878e31274b9824c67273dd354319f103c7453014",
-      "size": 4999709,
-      "url": "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.12.0/lazylongarm_0.12.0_linux_arm64.tar.gz"
+      "asset_id": 911719118,
+      "name": "lazylongarm_0.13.0_linux_arm64.tar.gz",
+      "sha256": "e7d55d6a0cc62e6ba67c45514e089f0515ef019d40919f91d56086cb785c84a8",
+      "size": 5024051,
+      "url": "https://github.com/daviddwlee84/lazylongarm/releases/download/v0.13.0/lazylongarm_0.13.0_linux_arm64.tar.gz"
     }
   },
-  "checksum_asset_id": 910154542,
-  "checksum_sha256": "af26cefaca37b9eac4cdb8ad508650517d0aa9cc2309824151adb0ee0753ff7e",
-  "release_id": 489918144,
-  "tag": "v0.12.0",
-  "version": "0.12.0"
+  "checksum_asset_id": 911719183,
+  "checksum_sha256": "ebc705d9aea5f10d4e716d3fdc2744daf23f3380718b41232b5c48f90f6fda7f",
+  "release_id": 490234688,
+  "tag": "v0.13.0",
+  "version": "0.13.0"
 }
